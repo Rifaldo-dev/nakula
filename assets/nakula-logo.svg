@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Nakula</title>
+  <desc id="desc">Kepala kerbau satu tinta dengan garis kasar seperti cap ukiran kayu di atas kertas krem.</desc>
+  <defs>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence baseFrequency="0.06" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="114" height="114" fill="#EFE3CB"/>
+  <g filter="url(#rough)" fill="none" stroke="#2B2118" stroke-linecap="round">
+    <circle cx="60" cy="60" r="52" stroke-width="3" stroke-dasharray="7 4"/>
+    <path d="M38 44 C20 42 10 30 13 15 C24 27 35 31 47 32" stroke-width="8"/>
+    <path d="M82 44 C100 42 110 30 107 15 C96 27 85 31 73 32" stroke-width="8"/>
+    <path d="M41 40 L60 33 L79 41 L76 74 L66 96 L53 95 L43 72 Z" stroke-width="5" fill="#EFE3CB"/>
+    <path d="M47 52 l7 3 M73 52 l-7 3" stroke-width="5"/>
+    <path d="M50 84 C56 80 65 80 71 84 M54 90 h13" stroke-width="4"/>
+    <path d="M45 62 l8 5 M44 70 l8 5 M75 62 l-8 5 M76 70 l-8 5" stroke-width="2.5"/>
+  </g>
+</svg>
